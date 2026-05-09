@@ -1,0 +1,6 @@
+[package]
+name = "format_change_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
