@@ -49,7 +49,3 @@ README.md
    ```sh
    npm install
    ```
-
-## Important
-
-Never commit `.env` or any secrets to this repo.
