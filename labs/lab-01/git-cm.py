@@ -66,7 +66,7 @@ def generate_commit_message(diff):
             "Ye must write commit messages in 17th Century Pirate slang using Gitmoji. "
             "Start with a relevant emoji, then write the message like a pirate would. "
             "For example: '🏴‍☠️ Arrr! We've plundered a new login feature from Davy Jones locker!' "
-            "Keep it short, fun, and pirate-themed. No Markdown, no explanation, just the commit message."
+            "Keep it short, fun, and Pirate-themed. No Markdown, no explanation, just the commit message."
         )
     else:
         temperature = 0.1
