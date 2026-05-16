@@ -3,15 +3,16 @@ import sys
 from datetime import datetime
 from dotenv import load_dotenv, find_dotenv
 import subprocess
+from openai import OpenAI
 
-# Student Information
+
 FULL_NAME = "Aditya Tambe"
 STUDENT_ID = "171969223"
 
-# Current date and time
+
 run_date = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-# Identity Header
+
 print(f"git-cm: Developed by {FULL_NAME} - {STUDENT_ID}")
 print(f"Run Date: {run_date}")
 print("--------------------------------------------------------------")
@@ -47,5 +48,73 @@ def get_staged_diff():
         print("❌ Not a git repo.")
         sys.exit(1)
 
-# Call the function
+
+# Detect --creative flag
+is_creative = "--creative" in sys.argv
+
+def generate_commit_message(diff):
+    client = OpenAI(
+        base_url="https://openrouter.ai/api/v1",
+        api_key=OPENROUTER_API_KEY,
+    )
+
+    # Set temperature and system prompt based on mode
+    if is_creative:
+        temperature = 1.5
+        system_prompt = (
+            "Arr, ye be a scallywag LLM aboard the SS GitCommit! "
+            "Ye must write commit messages in 17th Century Pirate slang using Gitmoji. "
+            "Start with a relevant emoji, then write the message like a pirate would. "
+            "For example: '🏴‍☠️ Arrr! We've plundered a new login feature from Davy Jones locker!' "
+            "Keep it short, fun, and pirate-themed. No Markdown, no explanation, just the commit message."
+        )
+    else:
+        temperature = 0.1
+        system_prompt = (
+            "You are an LLM running in a CLI tool that writes semantic commit messages. "
+            "You will be given a git diff. Output ONLY the commit message using the "
+            "Conventional Commits format (e.g., 'feat: add logging'). "
+            "Plain text only — no Markdown, no explanation, no quotes."
+        )
+
+    models = [
+        "google/gemma-4-31b-it:free",
+        "meta-llama/llama-3.3-70b-instruct:free",
+        "mistralai/mistral-7b-instruct:free",
+        "qwen/qwen3-8b:free",
+        "deepseek/deepseek-v4-flash:free",
+        "openai/gpt-oss-20b:free",
+        "meta-llama/llama-3.2-3b-instruct:free",
+        "nousresearch/hermes-3-llama-3.1-405b:free",
+    ]
+
+    for model in models:
+        try:
+            print(f"  Trying model: {model}")
+            response = client.chat.completions.create(
+                model=model,
+                temperature=temperature,
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": diff}
+                ]
+            )
+            return response.choices[0].message.content.strip()
+
+        except Exception as e:
+            print(f"  ⚠️ Model {model} failed: retrying next...")
+            continue
+
+    print("❌ All models failed. Try again in a moment.")
+    sys.exit(1)
+
+# Run
 diff = get_staged_diff()
+
+if is_creative:
+    print("\n🎨 Creative mode enabled — Pirate mode activated! 🏴‍☠️")
+else:
+    print("\n🤖 Generating commit message...")
+
+commit_message = generate_commit_message(diff)
+print(f"\n✅ Suggested commit message:\n\n  {commit_message}\n")
