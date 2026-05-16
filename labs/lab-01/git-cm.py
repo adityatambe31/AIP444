@@ -112,9 +112,9 @@ def generate_commit_message(diff):
 diff = get_staged_diff()
 
 if is_creative:
-    print("\n🎨 Creative mode enabled — Pirate mode activated! 🏴‍☠️")
+    print("\n🎨 Creative mode enabled — pirate mode activated! 🏴‍☠️")
 else:
     print("\n🤖 Generating commit message...")
 
 commit_message = generate_commit_message(diff)
-print(f"\n✅ Suggested commit message:\n\n  {commit_message}\n")
+print(f"\n✅ Suggested commit message:\n\n  {commit_message}\n")# git-cm: AI-powered commit message generator
