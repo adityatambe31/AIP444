@@ -17,10 +17,9 @@ print(f"git-cm: Developed by {FULL_NAME} - {STUDENT_ID}")
 print(f"Run Date: {run_date}")
 print("--------------------------------------------------------------")
 
-# Load .env from repo root
+
 load_dotenv(find_dotenv())
 
-# API Key Validation
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 if not OPENROUTER_API_KEY:
@@ -49,7 +48,7 @@ def get_staged_diff():
         sys.exit(1)
 
 
-# Detect --creative flag
+
 is_creative = "--creative" in sys.argv
 
 def generate_commit_message(diff):
@@ -58,7 +57,7 @@ def generate_commit_message(diff):
         api_key=OPENROUTER_API_KEY,
     )
 
-    # Set temperature and system prompt based on mode
+    
     if is_creative:
         temperature = 1.5
         system_prompt = (
@@ -108,7 +107,7 @@ def generate_commit_message(diff):
     print("❌ All models failed. Try again in a moment.")
     sys.exit(1)
 
-# Run
+
 diff = get_staged_diff()
 
 if is_creative:
@@ -117,4 +116,4 @@ else:
     print("\n🤖 Generating commit message...")
 
 commit_message = generate_commit_message(diff)
-print(f"\n✅ Suggested commit message:\n\n  {commit_message}\n")# git-cm: AI-powered commit message generator
+print(f"\n✅ Suggested commit message:\n\n  {commit_message}\n")
