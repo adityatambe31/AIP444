@@ -44,8 +44,3 @@ README.md
    ```sh
    pip install openai python-dotenv
    ```
-
-   **Node.js:**
-   ```sh
-   npm install
-   ```
