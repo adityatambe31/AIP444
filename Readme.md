@@ -27,9 +27,9 @@ README.md
 
 ## Tech Stack
 
-- **Languages:** Python / Node.js
+- **Languages:** Python
 - **AI Provider:** OpenRouter.ai
-- **Libraries:** `openai` SDK, `python-dotenv` (Python) / `dotenv` (Node.js)
+- **Libraries:** `openai` SDK, `python-dotenv` (Python) 
 
 ## Setup
 
