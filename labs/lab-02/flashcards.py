@@ -78,6 +78,17 @@ system_prompt = get_file_contents('SYSTEM_PROMPT.md', 'System prompt file')
 notes_content = get_file_contents(notes_path, 'Notes file')
 
 print(f"✅ Notes loaded: {notes_path} ({len(notes_content)} characters)")
+
+# --- Content Length Check (edge case guard) ---
+stripped = notes_content.strip()
+sentences = [s.strip() for s in re.split(r'[.!?]', stripped) if len(s.strip()) > 10]
+if len(sentences) < num_cards:
+    print(f"\n⚠️  INSUFFICIENT CONTENT")
+    print(f"The notes do not contain enough information to generate {num_cards} flashcard(s) without hallucinating.")
+    print(f"Reason: Found approximately {len(sentences)} usable sentence(s), but {num_cards} card(s) require at least {num_cards} distinct concepts.")
+    print(f"Suggestion: Please provide more detailed course notes with at least one paragraph per flashcard requested.")
+    sys.exit(0)
+
 print(f"🃏 Generating {num_cards} flashcard(s)...\n")
 
 # --- Generate Cards One at a Time ---
@@ -92,6 +103,7 @@ RULES:
 - MISCONCEPTION must be first-person student voice: "I think..." or "I thought..."
 - CHALLENGE must expand all acronyms e.g. Large Language Model (LLM)
 - CORRECTION must use your own words, do NOT repeat the EVIDENCE quote
+- If the notes are too short (fewer than 3 sentences or only 1 concept), output the INSUFFICIENT CONTENT message instead of a card
 - Output ONLY the card in === CARD {card_number} === format, nothing else
 
 <notes>
@@ -143,14 +155,11 @@ for i in range(1, num_cards + 1):
         print(f"  ❌ Failed to generate card {i}")
         continue
 
-    # Extract the card from response
-    import re
     matches = re.findall(r'(=== CARD \d+ ===.*?===)', card_text, re.DOTALL)
     if not matches:
-        # Card got cut off — use everything from === CARD onwards
         if '=== CARD' in card_text:
             matches = [card_text[card_text.index('=== CARD'):]]
-    
+
     if matches:
         all_cards.append(matches[0])
         print(f"  ✅ Card {i} done")
