@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Review Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #444;
+        }
+        .header {
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .summary {
+            margin-bottom: 20px;
+        }
+        .finding {
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .critical {
+            background-color: #ffcccc;
+            border-left: 5px solid red;
+        }
+        .warn {
+            background-color: #fff3cd;
+            border-left: 5px solid orange;
+        }
+        .info {
+            background-color: #d1ecf1;
+            border-left: 5px solid #0c5460;
+        }
+        .badge {
+            padding: 3px 5px;
+            border-radius: 3px;
+            font-size: 0.8em;
+            color: white;
+        }
+        .security {
+            background-color: #dc3545;
+        }
+        .maintainability {
+            background-color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Code Review Report</h1>
+        <p>Review Date: 2026-06-14 11:08:05</p>
+        <p>Total Issues: 10 | Critical: 3 | Warnings: 7</p>
+    </div>
+    <div class="summary">
+        <h2>Overall Assessment</h2>
+        <p>The code contains several critical security vulnerabilities, including hardcoded sensitive information and SQL injection risks. Immediate action is required to address these issues. Additionally, there are maintainability concerns that should be resolved to improve code clarity and performance.</p>
+    </div>
+    <h2>Findings</h2>
+    <div class="finding critical">
+        <span class="badge security">Critical</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 21<br>
+        <strong>Description:</strong> Hardcoded API key 'sk-12345-abcde-secret-key' found in api_key variable. Move to environment variable.
+    </div>
+    <div class="finding critical">
+        <span class="badge security">Critical</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 10<br>
+        <strong>Description:</strong> SQL injection vulnerability in get_user function due to string concatenation in SQL query.
+    </div>
+    <div class="finding critical">
+        <span class="badge maintainability">Critical</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 29<br>
+        <strong>Description:</strong> Hardcoded API key is a critical security issue. Store sensitive information securely and avoid hardcoding.
+    </div>
+    <div class="finding warn">
+        <span class="badge security">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 30<br>
+        <strong>Description:</strong> Sensitive data (API Key) written to log file 'debug.log'.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 4<br>
+        <strong>Description:</strong> Unused imports 'sys' and 'os'. Remove them to clean up the code.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 7<br>
+        <strong>Description:</strong> Missing return type annotation for 'get_user' function. Add '-> Any' to clarify the return type.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 10<br>
+        <strong>Description:</strong> Variable name 'x' is not descriptive. Rename to 'total_price' to clarify its purpose.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 11<br>
+        <strong>Description:</strong> Variable name 'p' is not descriptive. Rename to 'price' to clarify its purpose.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 12<br>
+        <strong>Description:</strong> Function 'calculate_total' is annotated to return 'int' but actually returns 'float'. Update the return type annotation to 'float'.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 25<br>
+        <strong>Description:</strong> Nested loops in 'process_data' function can lead to O(n^2) performance issues. Consider optimizing the logic.
+    </div>
+    <div class="finding warn">
+        <span class="badge maintainability">Warning</span>
+        <strong>File:</strong> bad-code.py <strong>Line:</strong> 34<br>
+        <strong>Description:</strong> Writing sensitive data (API Key) to a log file can lead to security vulnerabilities. Avoid logging sensitive information.
+    </div>
+</body>
+</html>
