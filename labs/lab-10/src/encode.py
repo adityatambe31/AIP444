@@ -50,6 +50,7 @@ async def encode_file(file_path: str | Path) -> DataURI:
         FileNotFoundError: If the file doesn't exist
         ValueError: If the file extension is unsupported
         ValueError: If the file is empty (0 bytes)
+        ValueError: If an SVG file is not valid UTF-8
     """
     path = Path(file_path)
     if not path.exists():
@@ -60,7 +61,13 @@ async def encode_file(file_path: str | Path) -> DataURI:
     media_type = _resolve_media_type(path)
 
     if media_type == MediaType.SVG:
-        data = path.read_text(encoding="utf-8").encode("utf-8")
+        data = path.read_bytes()
+        try:
+            data.decode("utf-8")
+        except UnicodeDecodeError as exc:
+            raise ValueError(
+                "Invalid UTF-8 SVG content"
+            ) from exc
     else:
         data = path.read_bytes()
 

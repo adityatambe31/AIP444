@@ -97,14 +97,12 @@ async def decode_to_file(
     data = _decode_base64(parsed.base64)
     if parsed.media_type == MediaType.SVG:
         try:
-            output.write_text(
-                data.decode("utf-8"),
-                encoding="utf-8",
-            )
+            data.decode("utf-8")
         except UnicodeDecodeError as exc:
             raise ValueError(
                 "Invalid UTF-8 SVG content"
             ) from exc
+        output.write_bytes(data)
         return
 
     output.write_bytes(data)
