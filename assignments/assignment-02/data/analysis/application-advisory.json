@@ -1,0 +1,507 @@
+{
+  "resume_file": "data/resume/aditya-resume.pdf",
+  "postings_evaluated": 9,
+  "advisories": [
+    {
+      "job_title": "Software Engineer, Agents & Automations",
+      "company_name": "Cohere",
+      "location": "Toronto, ON",
+      "source_file": "postings/software-engineer-agents-automations-cohere.pdf",
+      "fit": {
+        "overall_score": 86.0,
+        "matched_required_skills": [
+          "Python",
+          "TypeScript",
+          "React",
+          "Postgres"
+        ],
+        "missing_required_skills": [
+          "Kubernetes"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [],
+        "experience_fit_note": "The candidate has approximately 8 months of experience, which is on the junior end; however, the posting does not specify a minimum years requirement or explicit seniority level, leaving the door open for early-career applicants.",
+        "rationale": "The candidate matches 4 of 5 required skills (Python, TypeScript, React, Postgres), yielding a strong 86 fit score, with only Kubernetes missing — a gap that may be bridgeable given the otherwise solid technical alignment and the posting's lack of stated experience minimums."
+      },
+      "legitimacy": {
+        "company_name": "Cohere",
+        "domain": "cohere.com",
+        "registrar": "Tucows Domains Inc.",
+        "domain_age_days": 9652,
+        "domain_created": "2000-03-07",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "Cohere is a well-documented AI company with a Wikipedia presence, an active LinkedIn profile, credible news coverage including funding announcements, and a domain registered since 2000 that has been consistently maintained and renewed through 2028. All signals point to a legitimate, established enterprise AI company.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cohere",
+          "https://www.linkedin.com/company/cohere-ai",
+          "https://cohere.com",
+          "https://www.coherehealth.com/careers",
+          "https://www.cohere-tech.com"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Junior Software Engineer - Global Payments Engineering",
+      "company_name": "Scotiabank",
+      "location": "Toronto, ON",
+      "source_file": "postings/junior-software-engineer-global-payments-engineering-scotiabank.pdf",
+      "fit": {
+        "overall_score": 64.4,
+        "matched_required_skills": [
+          "Java",
+          "JavaScript",
+          "Python",
+          "PostgreSQL",
+          "MongoDB",
+          "RESTful APIs",
+          "CI/CD"
+        ],
+        "missing_required_skills": [
+          "MySQL",
+          "Git"
+        ],
+        "matched_preferred_skills": [
+          "Azure",
+          "Docker",
+          "Node.js",
+          "Express.js"
+        ],
+        "missing_preferred_skills": [
+          "Google Cloud",
+          "AWS",
+          "Kubernetes",
+          "Bitbucket",
+          "Ansible",
+          "Jenkins",
+          "Spring",
+          "DB2"
+        ],
+        "experience_fit_note": "The candidate has approximately 8 months of experience, which aligns with the junior-level seniority of this role; however, the posting does not specify a minimum years requirement, so the limited experience is not a disqualifying factor on its own.",
+        "rationale": "With 7 out of 9 required skills matched, the candidate covers the core technical stack well, but gaps in MySQL and Git — both fundamental tools in a banking engineering environment — alongside missing several preferred DevOps and cloud skills (Kubernetes, Jenkins, AWS, Spring) temper the overall fit to a moderate 64.4."
+      },
+      "legitimacy": {
+        "company_name": "Scotiabank",
+        "domain": "scotiabank.com",
+        "registrar": "MarkMonitor Inc.",
+        "domain_age_days": 11080,
+        "domain_created": "1996-04-09",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "Scotiabank is a well-established Canadian bank with a domain registered since 1996 (over 30 years old) via MarkMonitor, a registrar commonly used by large enterprises. The specific role is directly verifiable on Scotiabank's official jobs portal (jobs.scotiabank.com) and on LinkedIn, with no signs of impersonation or suspicious activity.",
+        "sources": [
+          "https://leadiq.com/c/scotiabank/5a1d7e62240000240058716a",
+          "https://www.globaldata.com/company-profile/the-bank-of-nova-scotia",
+          "https://ca.linkedin.com/company/scotiabank",
+          "https://en.wikipedia.org/wiki/Scotiabank",
+          "https://www.scotiabank.com/ca/en/about/our-company/corporate-profile.html"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Associate Software Engineer",
+      "company_name": "FDM Group",
+      "location": "Toronto, ON",
+      "source_file": "postings/associate-software-engineer-fdm-group.pdf",
+      "fit": {
+        "overall_score": 60.0,
+        "matched_required_skills": [
+          "Azure",
+          "Java",
+          "React"
+        ],
+        "missing_required_skills": [
+          "Selenium",
+          "Cucumber",
+          "AWS",
+          "Spring Boot"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [],
+        "experience_fit_note": "The candidate has approximately 8 months of experience, which aligns well with this entry-level role that requires no minimum years of experience.",
+        "rationale": "The candidate matches 3 of 7 required skills (Azure, Java, React), but is missing key testing and backend skills like Selenium, Cucumber, and Spring Boot, as well as AWS, which limits the fit to a moderate 60 despite the seniority level being appropriate."
+      },
+      "legitimacy": {
+        "company_name": "FDM Group",
+        "domain": "fdmgroup.com",
+        "registrar": "Tucows Domains Inc.",
+        "domain_age_days": 10141,
+        "domain_created": "1998-11-04",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "FDM Group has a well-established domain registered since 1998 (over 27 years old), a verified Wikipedia presence, an active LinkedIn company page, and reviews on both Glassdoor and Indeed, all of which are consistent with a large, established technology staffing and consulting firm. No red flags were identified in the available findings.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FDM_Group",
+          "https://www.fdmgroup.com/us/about-us",
+          "https://www.linkedin.com/company/fdm-group",
+          "https://www.gradcracker.com/hub/308/fdm-group/about-us",
+          "https://www.fdmgroup.com/us"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Full Stack Developer",
+      "company_name": "TD Bank",
+      "location": "Toronto, Ontario, Canada",
+      "source_file": "postings/full-stack-developer-td-bank-td-asset-management.pdf",
+      "fit": {
+        "overall_score": 43.3,
+        "matched_required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Python",
+          "Node.js",
+          "FastAPI",
+          "REST APIs",
+          "SQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "missing_required_skills": [
+          "HTML",
+          "CSS",
+          "Flask",
+          "Plotly Dash",
+          "Git",
+          "Microsoft Azure",
+          "AWS",
+          "Google Cloud Platform",
+          "Jira",
+          "GitHub",
+          "Azure DevOps"
+        ],
+        "matched_preferred_skills": [
+          "Python"
+        ],
+        "missing_preferred_skills": [
+          "Machine Learning",
+          "GenAI"
+        ],
+        "experience_fit_note": "The candidate has approximately 8 months of experience, well below the 2-year minimum the posting requires; this gap in seniority is a significant hurdle regardless of skill alignment.",
+        "rationale": "With a fit score of 43.3, the candidate matches 10 of the required technical skills (JavaScript, TypeScript, React, Python, Node.js, FastAPI, REST APIs, SQL, PostgreSQL, MongoDB) but is missing 11 others including foundational tools like HTML, CSS, Git, GitHub, and all three cloud platforms (Azure, AWS, GCP) that TD Bank explicitly requires, leaving substantial gaps in both tooling and cloud experience."
+      },
+      "legitimacy": {
+        "company_name": "TD Bank",
+        "domain": "td.com",
+        "registrar": "CSC Corporate Domains, Inc.",
+        "domain_age_days": 10344,
+        "domain_created": "1998-04-15",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "TD Bank is a well-established financial institution with a domain (td.com) registered since 1998, over 28 years old, and maintained by a reputable corporate registrar. Multiple authoritative sources confirm its existence, including Wikipedia, its own corporate profile pages, LinkedIn, and several job listing platforms showing Full Stack Developer roles consistent with the applicant's interest.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/TD_Bank_(United_States)",
+          "https://www.td.com/ca/en/about-td/corporate-profile",
+          "https://www.td.com/ca/en/about-td/corporate-profile/corporate-information",
+          "https://www.td.com/us/en/about-us/investor-relations",
+          "https://www.linkedin.com/company/td"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Software Engineer",
+      "company_name": "Ideogram",
+      "location": "Toronto, ON",
+      "source_file": "postings/software-engineer-ideogram.pdf",
+      "fit": {
+        "overall_score": 39.0,
+        "matched_required_skills": [
+          "React",
+          "Python"
+        ],
+        "missing_required_skills": [
+          "Claude Code",
+          "Codex"
+        ],
+        "matched_preferred_skills": [
+          "Docker",
+          "prompt engineering"
+        ],
+        "missing_preferred_skills": [
+          "OpenAPI",
+          "gRPC",
+          "Kubernetes",
+          "Redis",
+          "Memcached",
+          "GCP",
+          "Google Bigtable",
+          "BigQuery",
+          "Spanner",
+          "Pub/Sub",
+          "Terraform",
+          "Cloudflare",
+          "fine-tuning"
+        ],
+        "experience_fit_note": "The candidate has under a year of experience, which is on the junior end even for an unspecified seniority level; while the posting doesn't state a minimum years requirement, the breadth of preferred infrastructure and cloud skills expected suggests a mid-to-senior profile.",
+        "rationale": "With only 2 of 4 required skills matched (missing Claude Code and Codex, which are central to this role) and just 2 of 15 preferred skills covered, the candidate's current skill set and limited experience leave significant gaps relative to what Ideogram is looking for."
+      },
+      "legitimacy": {
+        "company_name": "Ideogram",
+        "domain": "ideogram.ai",
+        "registrar": "NameCheap, Inc.",
+        "domain_age_days": 1259,
+        "domain_created": "2023-02-28",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "Ideogram (ideogram.ai) is a well-documented AI company with a Wikipedia page, active LinkedIn presence, job listings on reputable platforms (Ashby, Index Ventures, Welcome to the Jungle), and a domain registered since February 2023 with a long expiry through 2033. No red flags were identified in the available data.",
+        "sources": [
+          "https://jobs.golden.ventures/jobs/mobius-ai",
+          "https://jobs.ashbyhq.com/ideogram",
+          "https://www.linkedin.com/company/ideogram-ai/jobs",
+          "https://www.indexventures.com/startup-jobs/ideogram-ai/software-engineer-ml-data-infrastructure-1",
+          "https://www.welcometothejungle.com/en/companies/ideogram"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Full Stack Engineer, Early Career",
+      "company_name": "Feathery",
+      "location": "Toronto, ON",
+      "source_file": "postings/full-stack-engineer-early-career-feathery.pdf",
+      "fit": {
+        "overall_score": 31.1,
+        "matched_required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Node.js"
+        ],
+        "missing_required_skills": [
+          "Django",
+          "API design",
+          "distributed systems",
+          "asynchronous processing",
+          "AWS"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [
+          "workflow tools",
+          "internal platforms",
+          "data-heavy applications",
+          "document processing",
+          "OCR",
+          "AI/ML",
+          "drag-and-drop interfaces",
+          "frontend state management"
+        ],
+        "experience_fit_note": "The candidate has under a year of experience, which aligns with the 'Early Career' seniority level Feathery is targeting — so experience level is not a barrier here.",
+        "rationale": "While the candidate matches 4 of the required skills (JavaScript, TypeScript, React, Node.js), they are missing 5 critical required skills including Django, AWS, API design, distributed systems, and asynchronous processing, and none of the preferred skills, resulting in a low fit score of 31.1 that reflects significant technical gaps for this role."
+      },
+      "legitimacy": {
+        "company_name": "Feathery",
+        "domain": null,
+        "registrar": null,
+        "domain_age_days": null,
+        "domain_created": null,
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "Feathery has a verifiable web presence including an official website (feathery.io), a LinkedIn company page, a Microsoft connector listing, and coverage on TechRadar. The specific job posting appears on Built In NYC and Remote Rocketship, and the company maintains an active careers page. No domain lookup data was returned, but the breadth of independent sources is consistent with a legitimate, operating company.",
+        "sources": [
+          "https://www.linkedin.com/company/feathery-ai",
+          "https://www.feathery.io/product-updates",
+          "https://learn.microsoft.com/en-us/connectors/featheryforms",
+          "https://www.techradar.com/pro/feathery",
+          "https://www.feathery.io"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Software Engineer",
+      "company_name": "Relay",
+      "location": "Toronto, ON",
+      "source_file": "postings/software-engineer-relay.pdf",
+      "fit": {
+        "overall_score": 30.9,
+        "matched_required_skills": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "DynamoDB",
+          "GitHub Actions"
+        ],
+        "missing_required_skills": [
+          "React Native",
+          "Terraform",
+          "AWS",
+          "RDS Postgres",
+          "Lambda",
+          "S3",
+          "SQS",
+          "SNS",
+          "SES",
+          "ElasticSearch",
+          "ECS",
+          "Cursor",
+          "Claude",
+          "GitHub",
+          "Datadog",
+          "Jira",
+          "Metabase"
+        ],
+        "matched_preferred_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "DynamoDB"
+        ],
+        "missing_preferred_skills": [
+          "AWS",
+          "ECS",
+          "S3",
+          "RDS",
+          "Lambda"
+        ],
+        "experience_fit_note": "The posting requires a minimum of 2 years of experience, but the candidate has approximately 8 months — well below the threshold. This gap in seniority is a significant barrier regardless of skill alignment.",
+        "rationale": "With a fit score of 30.9, the candidate matches only 5 of 17 required skills, missing critical AWS infrastructure tools (Lambda, ECS, S3, RDS Postgres, Terraform) and mobile development (React Native) that are central to this role. Combined with under a year of experience against a 2-year minimum, the candidate is not yet a strong match for this position."
+      },
+      "legitimacy": {
+        "company_name": "Relay",
+        "domain": "relayfi.com",
+        "registrar": "Amazon Registrar, Inc.",
+        "domain_age_days": 2862,
+        "domain_created": "2018-10-09",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "The domain relayfi.com was registered in October 2018, giving it nearly 8 years of age, and is actively maintained with a recent update in 2026. A LinkedIn company page exists under 'relaypro', consistent with Relay (relayfi.com) being a known fintech company serving small businesses. No significant red flags were identified in the available findings.",
+        "sources": [
+          "/goto?url=CAESYAHuR6pN6kVl45HxJa_6Qb88uYwR1iifb37ZnsMYyuN-_XqjrUGkAKpcJCVeQtaUxQPqC68XyijLNTXer9dOSJHxc6YDYM_H2u8LNv1TTTAmcJGtNUTxPSJ_yKBm6h__xA%3D%3D",
+          "/goto?url=CAESfwHuR6pNcjFuHM2sAR9Clzt18iMambUUqm_0YSpd8UOKKMvM9VcivJiymt9ezDexlkCEAL_1LQXfm29QuOq1bNO6468-Gp6yQIkCEjTNoMGhr2p5GtIDKxegiZycor19JFhrM3oKT3ukzhqw5DEFP8uAEgy-Vcq44dHO-3zMGM8%3D",
+          "/goto?url=CAESVQHuR6pNid9uAISUx-TepHwjJnaHIxpumD8yKpYEn391kKgfM0wzLsvJW80rQreU-XF4CnVZPtQg2iO0ZphD80hIJeedwMOODFnJmSmudPT2mTY8XFk%3D",
+          "/goto?url=CAESVAHuR6pNWsn5xpzzVI2tCUtLC0-jNubJPSPoKQDr-drkvMuE-cZvvCo4L9gI1wrER5Y-dOXvaKfo1-wMoWTebV2ruIoJrQwds6YgEYV8uq37fB0zdA%3D%3D",
+          "/goto?url=CAESZAHuR6pNfj5YL9mlJ0NugsBu4naiIesg1Zyd7Z09jiPr40lOc3Yt4j5JWtmO8_J1Ej5js421dRLybjYUbzvyOtQArxBSxVKsOcHd_du5C323VU7DUgG0ivxmwxL9nUHgfT31urk%3D"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Full Stack Developer",
+      "company_name": "TD Bank (TD Asset Management)",
+      "location": "Toronto, ON",
+      "source_file": "postings/full-stack-developer-td-bank-td-asset-management.pdf",
+      "fit": {
+        "overall_score": 21.3,
+        "matched_required_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "REST APIs",
+          "SQL",
+          "PostgreSQL",
+          "MongoDB"
+        ],
+        "missing_required_skills": [
+          "HTML",
+          "CSS",
+          "databases",
+          "Git",
+          "Agile delivery practices",
+          "debugging tools",
+          "Microsoft Azure",
+          "AWS",
+          "Google Cloud Platform",
+          "CI/CD tools",
+          "containers",
+          "automated testing",
+          "DevOps practices",
+          "Jira",
+          "GitHub",
+          "Azure DevOps"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [
+          "Familiarity with Python data libraries, dashboarding tools, automation, machine learning, or GenAI concepts"
+        ],
+        "experience_fit_note": "The posting requires a minimum of 2 years of experience, but the candidate has approximately 8 months — well below the threshold TD Bank is targeting for this Full Stack Developer role.",
+        "rationale": "While the candidate matches 7 required technical skills (JavaScript, TypeScript, React, REST APIs, SQL, PostgreSQL, MongoDB), they are missing 16 required skills — including foundational ones like HTML, CSS, Git, cloud platforms, CI/CD, and DevOps practices — and fall significantly short of the 2-year experience minimum, resulting in a low fit score of 21.3."
+      },
+      "legitimacy": {
+        "company_name": "TD Bank (TD Asset Management)",
+        "domain": "td.com",
+        "registrar": "CSC Corporate Domains, Inc.",
+        "domain_age_days": 10344,
+        "domain_created": "1998-04-15",
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "TD Bank (TD Asset Management) is a well-established financial institution with a domain registered since 1998 (over 28 years old) through a reputable corporate registrar. The role is listed directly on TD Bank's official Workday careers portal (td.wd3.myworkdayjobs.com) and corroborated by multiple credible sources including the official td.com website, a verified LinkedIn company page, and third-party job aggregators. No red flags were identified.",
+        "sources": [
+          "https://ca.linkedin.com/company/tdassetmanagement",
+          "https://www.td.com/ca/en/asset-management/home",
+          "https://ri-research-initiative.ca/partners/td-asset-management",
+          "https://www.td.com/gl/en/global-investment-solutions/about-us/our-business/td-asset-management",
+          "https://www.td.com/ca/en/asset-management/funds/solutions/portfolio-solutions/managed-assets-program"
+        ],
+        "research_failed": false
+      }
+    },
+    {
+      "job_title": "Software Engineer, Full Stack",
+      "company_name": "Gigi",
+      "location": "Toronto, ON",
+      "source_file": "postings/software-engineer-full-stack-gigi.pdf",
+      "fit": {
+        "overall_score": 20.6,
+        "matched_required_skills": [
+          "Python",
+          "FastAPI",
+          "TypeScript",
+          "Java",
+          "PostgreSQL"
+        ],
+        "missing_required_skills": [
+          "LangGraph",
+          "LangChain",
+          "Vue",
+          "Nuxt",
+          "Spring Boot",
+          "pgvector",
+          "Redis",
+          "NATS",
+          "AWS",
+          "Codex",
+          "Claude Code",
+          "Cursor"
+        ],
+        "matched_preferred_skills": [],
+        "missing_preferred_skills": [
+          "LLMs in production",
+          "evals",
+          "guardrails",
+          "tool use",
+          "retrieval",
+          "agent orchestration",
+          "cost and latency optimization",
+          "real-time data pipelines"
+        ],
+        "experience_fit_note": "The candidate has under a year of experience, which is quite limited for a full-stack role at a startup like Gigi that expects hands-on proficiency across a broad, specialized tech stack including AI/LLM tooling and cloud infrastructure.",
+        "rationale": "With only 5 of 17 required skills matched and zero preferred skills covered, the candidate lacks most of the core technologies this role demands — particularly the LLM/agent ecosystem (LangGraph, LangChain, Codex, Claude Code), the frontend stack (Vue, Nuxt), and backend/infrastructure tools (Spring Boot, Redis, NATS, AWS, pgvector). The low fit score of 20.6 accurately reflects a significant skills gap relative to what this posting requires."
+      },
+      "legitimacy": {
+        "company_name": "Gigi",
+        "domain": null,
+        "registrar": null,
+        "domain_age_days": null,
+        "domain_created": null,
+        "verdict": "likely_legitimate",
+        "red_flags": [],
+        "rationale": "Search results surface a LinkedIn company page for 'Gigi AI' and a Sequoia Capital portfolio page for Gigi, both of which are credible signals of a real, venture-backed company. No domain lookup data was returned, so domain age and registrar cannot be assessed, but the Sequoia association and LinkedIn presence provide reasonable confidence in legitimacy.",
+        "sources": [
+          "https://search-careers.gm.com/en/jobs/jr-202609925/senior-software-engineer-full-stack-web-development-gcp-vertex-ai-focus",
+          "https://scale.com/careers/4637484005",
+          "https://www.builtinla.com/jobs/dev-engineering/search/full-stack-engineer",
+          "https://www.dice.com/jobs/q-full+stack+developer-jobs",
+          "https://www.builtinchicago.org/jobs/dev-engineering/search/full-stack-engineer"
+        ],
+        "research_failed": false
+      }
+    }
+  ],
+  "generated_at": "2026-08-10T17:41:05"
+}

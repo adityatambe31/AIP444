@@ -1,0 +1,92 @@
+{
+  "full_name": "ADITYA MAHESH TAMBE",
+  "target_roles": [
+    "Software Developer"
+  ],
+  "total_years_experience": 0.66,
+  "skills": [
+    "Java",
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "SQL",
+    "C#",
+    "React",
+    "Next.js",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Authentication (JWT, OAuth)",
+    "Microservices",
+    "Jest",
+    "Postman",
+    "Unit Testing",
+    "Integration Testing",
+    "API Testing",
+    "PostgreSQL",
+    "MongoDB",
+    "DynamoDB",
+    "Snowflake",
+    "SQLite",
+    "AWS (ECS Fargate, S3, Cognito)",
+    "Azure",
+    "Docker",
+    "GitHub Actions",
+    "CI/CD",
+    "Grafana",
+    "Prometheus",
+    "Loki",
+    "OpenAI API",
+    "Anthropic Claude API",
+    "Pinecone",
+    "Retrieval-Augmented Generation (RAG)",
+    "Prompt Engineering",
+    "n8n",
+    "SAP",
+    "Microsoft Sentinel",
+    "Rapid7",
+    "Tailwind CSS",
+    "FastAPI"
+  ],
+  "experience": [
+    {
+      "title": "Software Developer Co-op – IT Operations",
+      "company": "Kubota Canada Ltd.",
+      "start_date": "May 2025",
+      "end_date": "Dec 2025",
+      "highlights": [
+        "Built and refined an AI chatbot prototype for internal SAP analyst workflows, collaborating with cross-functional teams to design, develop, test, and improve enterprise software features.",
+        "Developed monitoring dashboards and automated alerts using Grafana, Prometheus, Loki, Azure, and GitHub Actions to improve system reliability and operational visibility.",
+        "Tested enterprise software deployments, validated application updates, and supported vulnerability remediation using Microsoft Sentinel and Rapid7 to maintain secure, stable production environments."
+      ],
+      "technologies_used": [
+        "SAP",
+        "Grafana",
+        "Prometheus",
+        "Loki",
+        "Azure",
+        "GitHub Actions",
+        "Microsoft Sentinel",
+        "Rapid7"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "program": "Advanced Diploma – Computer Programming & Analysis",
+      "institution": "Seneca Polytechnic",
+      "graduation": "Sep 2026",
+      "gpa": "3.9 / 4.0"
+    }
+  ],
+  "certifications": [],
+  "projects": [
+    "Fragments Cloud Microservice",
+    "PropFusion",
+    "NutriEase"
+  ],
+  "source_file": "data/resume/aditya-resume.pdf",
+  "extracted_at": "2026-08-10T17:26:44"
+}

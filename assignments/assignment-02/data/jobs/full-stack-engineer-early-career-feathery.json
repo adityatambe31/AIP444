@@ -1,0 +1,84 @@
+{
+  "job_title": "Full Stack Engineer, Early Career",
+  "company_name": "Feathery",
+  "location": "Toronto, ON",
+  "remote_status": "onsite",
+  "posting_age_days": null,
+  "posting_age_note": "No date information provided in the posting.",
+  "required_skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Django",
+    "API design",
+    "distributed systems",
+    "asynchronous processing",
+    "AWS"
+  ],
+  "preferred_skills": [
+    "workflow tools",
+    "internal platforms",
+    "data-heavy applications",
+    "document processing",
+    "OCR",
+    "AI/ML",
+    "drag-and-drop interfaces",
+    "frontend state management"
+  ],
+  "experience_level": {
+    "seniority": "Early Career",
+    "min_years": null,
+    "max_years": null
+  },
+  "education_requirements": "Background in computer science",
+  "salary": {
+    "min_amount": null,
+    "max_amount": null,
+    "currency": null,
+    "period": null,
+    "raw_text": null
+  },
+  "key_responsibilities": [
+    "Design and build end-to-end features across frontend and backend systems",
+    "Develop APIs and services that power core product functionality",
+    "Build intuitive, responsive, and high-performance user interfaces",
+    "Own features from concept through production",
+    "Build and scale backend services for workflow automation and data processing",
+    "Develop asynchronous pipelines and distributed systems for handling large volumes of data",
+    "Work with AWS services and queueing systems to support scalable infrastructure",
+    "Ensure reliability, performance, and observability across systems",
+    "Implement user interfaces using modern frameworks",
+    "Optimize frontend performance, responsiveness, and usability",
+    "Collaborate with design to deliver polished, accessible user experiences",
+    "Contribute to frontend architecture and component systems",
+    "Partner with product and design to define and build new features",
+    "Work with other engineers to integrate APIs and data models effectively",
+    "Contribute to product planning, technical scoping, and architecture decisions",
+    "Help translate customer needs into scalable technical solutions"
+  ],
+  "company_research": {
+    "summary": "Feathery is a San Francisco-based AI operating and decisioning platform focused on financial services (insurance and wealth management). Founded in 2021, it helps firms automate operational workflows, consolidate client data, and drive AI-powered decisioning. The company serves more than 300 firms and recently raised a $30M Series A, signaling strong growth momentum. It is actively hiring as it scales its enterprise motion.",
+    "company_size": "51-200 employees (approximately 26-53 employees per various sources)",
+    "industry": "AI / Fintech / Business Productivity Software — specifically AI platforms for financial services (insurance and wealth management)",
+    "recent_news": [
+      "Feathery raised $30M in total funding including a Series A from investors including Portage Ventures, Index Ventures, Allstate Strategic Ventures, Clocktower Ventures, Erie Strategic Ventures, and Bain Capital Ventures (July 2026).",
+      "Feathery published a blog post in March 2024 reflecting on lessons from taking a SaaS startup profitable during a downturn, noting active hiring and upcoming product updates.",
+      "Feathery is described as one of the fastest-growing AI platforms for financial services, serving 300+ firms across insurance and wealth management."
+    ],
+    "culture_signals": [
+      "Company blog highlights a scrappy, growth-oriented mindset — reflecting on lessons learned from achieving profitability during a market downturn.",
+      "Actively hiring as they scale their enterprise motion, suggesting a growth-phase startup culture with opportunities for early-career engineers to have significant impact.",
+      "Small team size (estimated 26-53 employees) implies a tight-knit environment where individual contributions are highly visible."
+    ],
+    "sources": [
+      "https://www.feathery.io/blog/lessons-taking-startup-profitable",
+      "https://vcnewsdaily.com/feathery/venture-capital-funding/ytdmbtkttm",
+      "https://www.investmentnews.com/fintech/feathery-raises-30-million-to-power-ai-driven-ria-operations/267406",
+      "https://www.saasrise.com/deals/feathery-secures-30m-to-scale-the-ai-operating-decisioning-system-for-financial-services-7e4eb8a8-6c66-4700-93ce-50392a020453"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/full-stack-engineer-early-career-feathery.pdf",
+  "extracted_at": "2026-08-10T16:56:14"
+}

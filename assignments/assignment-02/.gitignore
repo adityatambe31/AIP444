@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal input data - not committed per assignment instructions
+postings/
+resume.pdf
+resume.docx
+data/resume/*.pdf
+data/resume/*.docx

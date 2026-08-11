@@ -1,0 +1,72 @@
+{
+  "job_title": "Software Engineer, Agents & Automations",
+  "company_name": "Cohere",
+  "location": "Toronto, ON",
+  "remote_status": "hybrid",
+  "posting_age_days": null,
+  "posting_age_note": "No date information provided in the posting.",
+  "required_skills": [
+    "Python",
+    "TypeScript",
+    "React",
+    "Postgres",
+    "Kubernetes"
+  ],
+  "preferred_skills": [],
+  "experience_level": {
+    "seniority": null,
+    "min_years": null,
+    "max_years": null
+  },
+  "education_requirements": null,
+  "salary": {
+    "min_amount": null,
+    "max_amount": null,
+    "currency": null,
+    "period": null,
+    "raw_text": null
+  },
+  "key_responsibilities": [
+    "Design, build, ship, and maintain core capabilities for North's Agents & Automations platform.",
+    "Build product and platform features that help users create, run, debug, evaluate, and improve agents and automations.",
+    "Own features end-to-end, from technical design through implementation, testing, launch, and iteration.",
+    "Work across the stack, from frontend product surfaces to backend systems.",
+    "Make practical technical decisions that balance speed, quality, depth, and user impact.",
+    "Collaborate closely with product, design, modelling, customer-facing teams, and other engineers.",
+    "Use AI actively in your work while maintaining accountability for quality and reliability."
+  ],
+  "company_research": {
+    "summary": "Cohere is an enterprise-focused AI company founded by Aidan Gomez, specializing in large language models (LLMs) and AI solutions for businesses. Unlike consumer-facing AI companies, Cohere targets enterprise deployments with a focus on security, scalability, and cloud flexibility. The company has seen explosive growth, surpassing $100M in ARR by 2025 and doubling revenue in the first half of 2025. It raised a $500M Series D in mid-2024 at a $5.5B valuation (with some estimates now at $7B+), with investors including Cisco, AMD, and Fujitsu. Cohere is strategically positioned for agentic AI, with models like Command R+ and Command A optimized for RAG, tool use, and multi-step automation — directly relevant to an Agents & Automations role. The company has expanded globally with offices in NYC, Montreal, Paris, Seoul, and London, and received $240M in Canadian government funding for a domestic AI data center.",
+    "company_size": "800+ employees (grew from ~250 in mid-2024 to over 800 by early 2026)",
+    "industry": "Enterprise AI / Large Language Models (LLMs) / Generative AI",
+    "recent_news": [
+      "Raised $500M Series D in July 2024 at a $5.5B valuation, with participation from Cisco, AMD, and Fujitsu",
+      "Received $240M in Canadian government public funding in December 2024 as part of the Canadian Sovereign AI Compute Strategy",
+      "Surpassed $100M in ARR in 2025, doubling annualized revenue in the first half of 2025",
+      "Recruited Joëlle Pineau (former Meta AI Research head and LLaMA co-leader) as Chief AI Officer in 2025",
+      "Launched North for Banking in partnership with RBC in January 2025",
+      "Expanded offices to Montreal, Paris, and Seoul in 2025",
+      "Released Command A (111B parameters, 256K context) in mid-2025, following Command R+ in April 2024",
+      "Partnered with LG to develop a Korean LLM and customized the North platform for Korean companies",
+      "Co-developed Takane, a Japanese LLM, in partnership with Fujitsu in 2024"
+    ],
+    "culture_signals": [
+      "Enterprise-first culture — ~85% of business comes from private deployments and long-term contracts, signaling a focus on reliability and customer trust",
+      "Described as one of the fastest-growing enterprise software companies ever, suggesting a high-growth, fast-paced environment",
+      "Expanding headcount rapidly (250 to 800+ in roughly 18 months), indicating active hiring and scaling challenges",
+      "Recognized as a 'national champion' in Canada's AI strategy, suggesting strong national pride and government alignment",
+      "Hiring top-tier research talent (e.g., Joëlle Pineau) signals a strong emphasis on research quality and technical excellence",
+      "Global expansion across multiple continents suggests an internationally diverse and distributed team"
+    ],
+    "sources": [
+      "https://av.vc/blog/vc-masterclass-the-explosive-ai-company-with-a-huge-niche-cohere",
+      "https://en.wikipedia.org/wiki/Cohere",
+      "https://intuitionlabs.ai/articles/cohere-enterprise-ai-llm-profile",
+      "https://tsginvest.com/cohere",
+      "https://www.youtube.com/watch?v=SqkaygP6RN8"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/software-engineer-agents-automations-cohere.pdf",
+  "extracted_at": "2026-08-10T16:57:53"
+}

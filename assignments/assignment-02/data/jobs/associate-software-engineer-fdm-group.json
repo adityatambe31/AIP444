@@ -1,0 +1,66 @@
+{
+  "job_title": "Associate Software Engineer",
+  "company_name": "FDM Group",
+  "location": "Toronto, ON",
+  "remote_status": "onsite",
+  "posting_age_days": null,
+  "posting_age_note": null,
+  "required_skills": [
+    "Selenium",
+    "Cucumber",
+    "AWS",
+    "Azure",
+    "Java",
+    "React",
+    "Spring Boot"
+  ],
+  "preferred_skills": [],
+  "experience_level": {
+    "seniority": "entry level",
+    "min_years": 0.0,
+    "max_years": null
+  },
+  "education_requirements": "university degree level (bachelor or higher)",
+  "salary": {
+    "min_amount": 50000.0,
+    "max_amount": 50000.0,
+    "currency": "CAD",
+    "period": "yearly",
+    "raw_text": "$50,000 annually"
+  },
+  "key_responsibilities": [
+    "Test software manually and with tools like Selenium and Cucumber",
+    "Build and deploy cloud-native applications on AWS or Azure",
+    "Design and build full-stack web applications using Java, Spring Boot, and React",
+    "Deliver solutions across the application lifecycle"
+  ],
+  "company_research": {
+    "summary": "FDM Group is an award-winning global business and technology consultancy founded in 1991, headquartered in the UK and listed on the London Stock Exchange. For over 30 years, FDM has operated a distinctive 'consultant model' — recruiting, training, and deploying consultants to client sites across industries. They have helped launch more than 25,000 careers globally and partner with over 300 companies worldwide. In March 2024, FDM underwent a brand refresh and unveiled five specialist practice areas: Software Engineering, Data & Analytics, IT Operations, Change & Transformation, and Risk, Regulation & Compliance. The company operates across multiple geographies including the US, Canada, Australia, and EMEA. However, FDM has faced significant financial headwinds in 2024, with revenue declining sharply and profit before tax falling 73% year-on-year, reflecting challenging market conditions across its major markets.",
+    "company_size": "1,001–5,000 employees (approximately 2,500+ internal staff; ~2,003 consultants deployed with clients as of end 2024)",
+    "industry": "Information Technology & Services (Business and Technology Consultancy, Staffing/Outsourcing)",
+    "recent_news": [
+      "FDM Group's revenue plunged approximately 31% in 2024 amid challenging market conditions, with profit before tax falling 73% to £7.6 million (from £28.1 million in 2023).",
+      "FDM ended 2024 with 2,003 consultants placed with clients, down from 2,578 in the prior year, and incurred £2.6 million in exceptional costs related to aligning undeployed consultants and internal staff with market demand.",
+      "FDM recognised a goodwill and asset impairment charge of £3.3 million in respect of its EMEA segment, which generated a loss before income tax for the year.",
+      "In March 2024, FDM underwent a brand refresh and launched five specialist practice areas including Software Engineering, Data & Analytics, IT Operations, Change & Transformation, and Risk, Regulation & Compliance.",
+      "Dividend per share was cut by 56% to 10p (from 22.5p in 2023), reflecting the tougher financial environment."
+    ],
+    "culture_signals": [
+      "FDM positions diversity, equity, and inclusivity as core to everything it does, and markets itself as an inclusive employer.",
+      "The company is known for its 'Returners' and 'Ex-Forces' programmes, supporting career changers and underrepresented groups entering tech.",
+      "FDM's model is built around training and launching careers — it has helped over 25,000 people start careers globally, suggesting a strong learning and development culture.",
+      "The consultant model means employees are typically deployed at client sites, which can mean varied work environments depending on the client rather than a single FDM office culture.",
+      "The company has faced cost-cutting measures due to market conditions, including reducing undeployed consultant headcount, which may signal some instability in the near term."
+    ],
+    "sources": [
+      "https://www.investegate.co.uk/announcement/rns/fdm-group-holdings---fdm/preliminary-results/9479264",
+      "https://www.staffingindustry.com/news/global-daily-news/fdm-group-revenue-plunges-31-amid-challenging-market-conditions",
+      "https://en.wikipedia.org/wiki/FDM_Group",
+      "https://www.fdmgroup.com/investors-hub",
+      "https://www.linkedin.com/company/fdm-group"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/associate-software-engineer-fdm-group.pdf",
+  "extracted_at": "2026-08-10T16:54:05"
+}

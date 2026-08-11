@@ -1,0 +1,85 @@
+{
+  "job_title": "Full Stack Developer",
+  "company_name": "TD Bank",
+  "location": "Toronto, Ontario, Canada",
+  "remote_status": "not listed",
+  "posting_age_days": null,
+  "posting_age_note": "No date information provided in the job posting.",
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Python",
+    "Node.js",
+    "FastAPI",
+    "Flask",
+    "Plotly Dash",
+    "Git",
+    "REST APIs",
+    "SQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Microsoft Azure",
+    "AWS",
+    "Google Cloud Platform",
+    "Jira",
+    "GitHub",
+    "Azure DevOps"
+  ],
+  "preferred_skills": [
+    "Python",
+    "Machine Learning",
+    "GenAI"
+  ],
+  "experience_level": {
+    "seniority": null,
+    "min_years": 2.0,
+    "max_years": null
+  },
+  "education_requirements": "Bachelor's degree in Computer Science, Software Engineering, or a related field",
+  "salary": {
+    "min_amount": 105000.0,
+    "max_amount": 145000.0,
+    "currency": "CAD",
+    "period": "yearly",
+    "raw_text": "$105,000 - $145,000 CAD"
+  },
+  "key_responsibilities": [
+    "Develop, test, debug, and maintain front-end and back-end applications",
+    "Build responsive user interfaces",
+    "Support back-end development and webapps",
+    "Participate in code reviews, testing cycles, troubleshooting, and defect resolution",
+    "Collaborate with cross-functional teams to understand requirements and translate them into technical solutions",
+    "Write clean, maintainable, and well-documented code",
+    "Assist with deployment, version control, and continuous improvement activities",
+    "Stay current with emerging technologies and contribute ideas to improve tools, processes, and user experience"
+  ],
+  "company_research": {
+    "summary": "TD Bank Group (Toronto-Dominion Bank) is one of North America's largest financial institutions, ranking 6th by assets on the continent. It serves approximately 28 million customers globally and employs over 95,000 colleagues. TD operates across Canadian Personal and Commercial Banking, U.S. Retail, Wealth Management and Insurance, and Wholesale Banking segments. It is a publicly traded, large-cap bank with a market cap of around $168 billion CAD. For a Full Stack Developer, TD represents a large enterprise technology environment within financial services, with significant investment in digital banking platforms across both Canada and the U.S.",
+    "company_size": "95,000+ employees",
+    "industry": "Banking / Financial Services",
+    "recent_news": [
+      "TD Bank Group reported Q4 and full fiscal year 2024 results in December 2024, noting a civil matter provision of $274 million and integration-related costs in Wholesale Banking.",
+      "TD Securities completed a US$2.5 billion secondary block trade of Schwab shares in Q4 2024, one of the ten largest U.S. block trades since 2010.",
+      "TD Bank has faced layoffs in 2025 (referenced in search results, though details were not fully captured).",
+      "TD faced an industry-wide U.S. record-keeping matter resulting in a $102 million provision in early 2024."
+    ],
+    "culture_signals": [
+      "As a large enterprise bank with 95,000+ employees, TD operates in a structured, regulated corporate environment typical of major financial institutions.",
+      "TD emphasizes community support, noting over 3,300 community organizations received support in 2024.",
+      "The bank has significant technology investment given its scale of digital banking operations across North America."
+    ],
+    "sources": [
+      "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2024/q1/2024-q1-reports-shareholders-en.pdf",
+      "https://td.mediaroom.com/2024-12-05-TD-Bank-Group-Reports-Fourth-Quarter-and-Fiscal-2024-Results",
+      "https://www.td.com/ca/en/about-td/for-investors/investor-relations/financial-information/annual-report-2024",
+      "https://wowa.ca/td-bank-stock",
+      "https://www.ebsco.com/research-starters/business-and-management/toronto-dominion-bank-td-bank"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/full-stack-developer-td-bank-td-asset-management.pdf",
+  "extracted_at": "2026-08-10T16:55:15"
+}

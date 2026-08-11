@@ -1,0 +1,84 @@
+{
+  "job_title": "Junior Software Engineer - Global Payments Engineering",
+  "company_name": "Scotiabank",
+  "location": "Toronto, ON",
+  "remote_status": null,
+  "posting_age_days": null,
+  "posting_age_note": null,
+  "required_skills": [
+    "Java",
+    "JavaScript",
+    "Python",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB",
+    "RESTful APIs",
+    "CI/CD",
+    "Git"
+  ],
+  "preferred_skills": [
+    "Google Cloud",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Bitbucket",
+    "Ansible",
+    "Jenkins",
+    "Spring",
+    "Node.js",
+    "Express.js",
+    "DB2"
+  ],
+  "experience_level": {
+    "seniority": "Junior",
+    "min_years": null,
+    "max_years": null
+  },
+  "education_requirements": null,
+  "salary": {
+    "min_amount": null,
+    "max_amount": null,
+    "currency": null,
+    "period": null,
+    "raw_text": null
+  },
+  "key_responsibilities": [
+    "Engage in a fast-paced and stimulating environment",
+    "Build and develop on strategic, forward-looking infrastructure",
+    "Engineers software solutions that meet the needs of stakeholders",
+    "Participates in merging, integrating, versioning, and promoting code",
+    "Triaging and problem-solving production incidents",
+    "Collaborates to provide estimation and break down of work",
+    "Proactively provide guidance and recommendation for the software design",
+    "Actively participates in knowledge exchange forums"
+  ],
+  "company_research": {
+    "summary": "Scotiabank (Bank of Nova Scotia) is one of Canada's Big Five banks and a Canadian multinational banking and financial services company headquartered in Toronto, Ontario. It is the third-largest Canadian bank by assets and deposits, serving over 25 million customers globally. The bank offers personal and commercial banking, wealth management, corporate and investment banking, and global payments services. Its Global Payments Engineering team works in a fast-paced environment within the trillion-dollar payments industry, building and innovating on strategic technology solutions across a wide range of internal and external business lines.",
+    "company_size": "~88,000 employees globally",
+    "industry": "Banking & Financial Services",
+    "recent_news": [
+      "In August 2024, Scotiabank announced the acquisition of a 14.9% equity interest in KeyCorp (a U.S. regional bank) for approximately $2.8 billion.",
+      "Scotiabank reported net income of $7,758 million for fiscal year 2025, a slight decrease from $7,892 million in 2024, driven by higher non-interest expenses and provision for credit losses.",
+      "In Q4 2024, the Bank recorded impairment charges of $343 million related to its investment in Bank of Xi'an Co. Ltd. in China due to weakening economic outlook.",
+      "In Q4 2024, Scotiabank recorded an impairment of software intangible assets of $97 million ($70 million after-tax).",
+      "CEO and Group Head Jake Lawrence left the bank in February 2024 after 22 years to join Power Corporation of Canada."
+    ],
+    "culture_signals": [
+      "The Global Payments Engineering team is described as a fast-paced and challenging environment with opportunities to build new relationships and make an impact in the payments industry.",
+      "The team emphasizes innovation, collaboration, and delivering customer value.",
+      "Engineers are exposed to a wide range of businesses both internally and externally, leveraging Scotiabank's strong technology base.",
+      "The role involves working across multiple technology stacks and collaborating with Business Analysts and Architects."
+    ],
+    "sources": [
+      "https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2025/q4/Annual_Report_2025_EN.pdf",
+      "https://www.scotiabank.com/corporate/en/home/media-centre/media-centre/news-release.html?id=4256&language=en",
+      "https://en.wikipedia.org/wiki/Scotiabank",
+      "https://www.zoominfo.com/c/scotiabank/27448809",
+      "https://jobs.scotiabank.com/job/Toronto-Software-Engineer%2C-Global-Payments-Technology-ON-M1L4S2/603523017"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/junior-software-engineer-global-payments-engineering-scotiabank.pdf",
+  "extracted_at": "2026-08-10T16:57:04"
+}

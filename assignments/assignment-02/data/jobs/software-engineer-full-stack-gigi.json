@@ -1,0 +1,84 @@
+{
+  "job_title": "Software Engineer, Full Stack",
+  "company_name": "Gigi",
+  "location": "Toronto, ON",
+  "remote_status": "hybrid",
+  "posting_age_days": null,
+  "posting_age_note": "No date information provided in the posting.",
+  "required_skills": [
+    "Python",
+    "FastAPI",
+    "LangGraph",
+    "LangChain",
+    "TypeScript",
+    "Vue",
+    "Nuxt",
+    "Java",
+    "Spring Boot",
+    "PostgreSQL",
+    "pgvector",
+    "Redis",
+    "NATS",
+    "AWS",
+    "Codex",
+    "Claude Code",
+    "Cursor"
+  ],
+  "preferred_skills": [
+    "LLMs in production",
+    "evals",
+    "guardrails",
+    "tool use",
+    "retrieval",
+    "agent orchestration",
+    "cost and latency optimization",
+    "real-time data pipelines"
+  ],
+  "experience_level": {
+    "seniority": null,
+    "min_years": null,
+    "max_years": null
+  },
+  "education_requirements": null,
+  "salary": {
+    "min_amount": 110000.0,
+    "max_amount": 200000.0,
+    "currency": "USD",
+    "period": "yearly",
+    "raw_text": "$110k to $200k"
+  },
+  "key_responsibilities": [
+    "Own end-to-end feature development for Gigi, our AI agent",
+    "Design APIs, build interfaces, model data, integrate services, write tests, debug production issues, and make architectural decisions",
+    "Use AI coding tools to plan, implement, test, debug, and review software",
+    "Build the agent's judgment, deciding what Gigi should do autonomously versus escalating to a human",
+    "Design tools, retrieval, memory, evaluations, guardrails, and human approval flows",
+    "Work directly with customers, including sitting in on calls and taking feedback"
+  ],
+  "company_research": {
+    "summary": "Gigi is a Paris-based (relocating to the US/San Francisco) AI-powered professional social networking startup. Originally founded by Clara Gold as an AI dating app, it pivoted in 2025 to a LinkedIn-competitor focused on using AI to connect professionals. The company has raised $11-13M total across multiple rounds, with notable backers including Sequoia Capital, OpenAI, Khosla Ventures, and DST Global. It is currently in invite-only beta in the US and Europe and is actively hiring an engineering team as it moves its HQ to the US.",
+    "company_size": "Early-stage startup; small team (exact headcount not disclosed, but actively building out engineering team post-2025 US move)",
+    "industry": "AI-powered professional social networking / Social Media / AI & Data Infrastructure",
+    "recent_news": [
+      "September 2025: Gigi raised a $3M extension round led by Khosla Ventures to fund its relocation from Paris to the US and continued product development.",
+      "2025: Gigi pivoted from an AI dating app to an AI-powered professional networking platform competing with LinkedIn.",
+      "2025: Launched an invite-only beta in the US and Europe backed by OpenAI, Sequoia Capital, and Khosla Ventures.",
+      "The company has raised $11-13M in total funding across 4 rounds."
+    ],
+    "culture_signals": [
+      "Founded by a French entrepreneur (Clara Gold) with a history of rapid iteration and pivoting based on market insights.",
+      "Backed by high-profile investors (OpenAI, Sequoia, Khosla Ventures), signaling ambition to scale quickly.",
+      "Moving HQ to the US (San Francisco) to 'crack' the American market — suggests a high-growth, startup hustle mentality.",
+      "Engineering team is being built from scratch in the US, meaning early hires will likely have significant influence on technical direction."
+    ],
+    "sources": [
+      "https://jobs.ashbyhq.com/gigi/5fb915ce-aa72-41a7-976e-430a10928c24",
+      "https://startupintros.com/orgs/gigi",
+      "https://sifted.eu/articles/gigi-openai-sequoia-extension-round-us-move",
+      "https://www.caplight.com/company/gigi-co"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/software-engineer-full-stack-gigi.pdf",
+  "extracted_at": "2026-08-10T16:59:07"
+}

@@ -1,0 +1,82 @@
+{
+  "job_title": "Software Engineer",
+  "company_name": "Ideogram",
+  "location": "Toronto, ON",
+  "remote_status": "not listed",
+  "posting_age_days": null,
+  "posting_age_note": null,
+  "required_skills": [
+    "React",
+    "Python",
+    "Claude Code",
+    "Codex"
+  ],
+  "preferred_skills": [
+    "OpenAPI",
+    "gRPC",
+    "Kubernetes",
+    "Redis",
+    "Memcached",
+    "GCP",
+    "Google Bigtable",
+    "BigQuery",
+    "Spanner",
+    "Pub/Sub",
+    "Docker",
+    "Terraform",
+    "Cloudflare",
+    "prompt engineering",
+    "fine-tuning"
+  ],
+  "experience_level": {
+    "seniority": null,
+    "min_years": null,
+    "max_years": null
+  },
+  "education_requirements": "Bachelor's degree in Computer Science, Engineering, related field, or equivalent practical experience",
+  "salary": {
+    "min_amount": null,
+    "max_amount": null,
+    "currency": null,
+    "period": null,
+    "raw_text": null
+  },
+  "key_responsibilities": [
+    "Build products that put generative AI into the hands of creators",
+    "Build infrastructure to accelerate model development",
+    "Work across the entire stack from frontend to backend systems",
+    "Optimize backend systems that serve millions",
+    "Ship features based on user feedback",
+    "Navigate ambiguity and turn open-ended problems into technical direction",
+    "Design APIs and data models",
+    "Explain technical concepts to engineers and non-technical stakeholders",
+    "Participate in code reviews"
+  ],
+  "company_research": {
+    "summary": "Ideogram is a Toronto-based AI startup specializing in text-to-image generation, with a particular strength in rendering accurate typography within images — solving the so-called 'spelling problem' in generative AI. Founded in 2022 by alumni from Google Brain and the University of Toronto, the company has raised $96.5M in total funding (Seed + Series A led by Andreessen Horowitz). It competes with Midjourney and DALL-E 3, and has released multiple major model versions including Ideogram 2.0 and 3.0. The platform targets graphic designers, marketers, and creators who need precise, brand-driven visuals.",
+    "company_size": "~49 employees (small startup)",
+    "industry": "Artificial Intelligence / Generative AI / Graphic Design Software",
+    "recent_news": [
+      "Raised $80M Series A in February 2024 led by Andreessen Horowitz to expand AI image generation capabilities.",
+      "Launched Ideogram 2.0 in May 2024 with improved text rendering and competitive pricing, positioning itself against Midjourney and DALL-E 3.",
+      "Launched Ideogram 3.0 in 2025, continuing to advance typography-integrated image generation.",
+      "Reported ~$7M ARR as of 2025, with rapid Asia-Pacific user growth (~90% increase in monthly active users during 2025)."
+    ],
+    "culture_signals": [
+      "Team has deep academic and research roots, with founders from Google Brain and the University of Toronto, suggesting a research-driven culture.",
+      "Small team (~49 employees) implies a startup environment with likely high ownership and broad responsibilities per engineer.",
+      "Rapid product velocity with frequent major releases (2.0, 3.0) suggests a fast-paced, execution-focused culture.",
+      "Backed by top-tier VCs (a16z, Index Ventures, Pear VC), which typically signals high-growth expectations."
+    ],
+    "sources": [
+      "https://forgeglobal.com/ideogram-ai_stock",
+      "https://tracxn.com/d/companies/ideogram/__FH8PLnWCb6_QLGv418aO_S7lfpSiLjL9W6rq3MykruA",
+      "https://getlatka.com/companies/ideogram.ai",
+      "https://businessmodelcanvastemplate.com/blogs/target-market/ideogram-target-market",
+      "https://tech-now.io/en/blogs/ideogram-3-0-review-2025-the-ultimate-ai-image-generator-for-text-style-control"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/software-engineer-ideogram.pdf",
+  "extracted_at": "2026-08-10T17:00:07"
+}

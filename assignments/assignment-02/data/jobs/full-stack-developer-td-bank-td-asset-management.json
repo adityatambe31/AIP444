@@ -1,0 +1,85 @@
+{
+  "job_title": "Full Stack Developer",
+  "company_name": "TD Bank (TD Asset Management)",
+  "location": "Toronto, ON",
+  "remote_status": "not listed",
+  "posting_age_days": null,
+  "posting_age_note": null,
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "REST APIs",
+    "databases",
+    "Git",
+    "Agile delivery practices",
+    "debugging tools",
+    "Microsoft Azure",
+    "AWS",
+    "Google Cloud Platform",
+    "CI/CD tools",
+    "containers",
+    "automated testing",
+    "DevOps practices",
+    "SQL",
+    "PostgreSQL",
+    "MongoDB",
+    "Jira",
+    "GitHub",
+    "Azure DevOps"
+  ],
+  "preferred_skills": [
+    "Familiarity with Python data libraries, dashboarding tools, automation, machine learning, or GenAI concepts"
+  ],
+  "experience_level": {
+    "seniority": null,
+    "min_years": 2.0,
+    "max_years": null
+  },
+  "education_requirements": "Bachelor's degree in Computer Science, Software Engineering, or a related field",
+  "salary": {
+    "min_amount": 105000.0,
+    "max_amount": 145000.0,
+    "currency": "CAD",
+    "period": "yearly",
+    "raw_text": "$105,000 - $145,000 CAD"
+  },
+  "key_responsibilities": [
+    "Develop, test, debug, and maintain front-end and back-end applications",
+    "Build responsive user interfaces using modern web technologies (ie, HTML, CSS, JavaScript, TypeScript etc)",
+    "Support back-end development and webapps (ie, technologies such as React, Plotly Dash, Python, Node.js, FastAPI, Flask, etc)",
+    "Participate in code reviews, testing cycles, troubleshooting, and defect resolution.",
+    "Collaborate with cross-functional teams to understand requirements and translate them into technical solutions.",
+    "Write clean, maintainable, and well-documented code that follows team standards and software engineering best practices",
+    "Assist with deployment, version control, and continuous improvement activities (ie. Git, cloud platforms etc).",
+    "Stay current with emerging technologies and contribute ideas to improve tools, processes, and user experience"
+  ],
+  "company_research": {
+    "summary": "TD Asset Management Inc. (TDAM) is a wholly-owned subsidiary of TD Bank Group and a major North American investment management firm headquartered in Toronto, Ontario. TDAM manages approximately $454 billion in assets (as of March 2024) on behalf of corporations, pension funds, endowments, foundations, and nearly 2 million retail investors. It offers mutual funds, ETFs, and professionally managed portfolios. TDAM has a 25-year legacy and is increasingly leveraging AI and quantitative investing strategies. A Full Stack Developer role at TDAM sits within the Business Innovation team, working closely with data, with a salary range of $105,000–$145,000 CAD.",
+    "company_size": "1,001-5,000 employees (TD Asset Management specifically); TD Bank Group overall is much larger",
+    "industry": "Financial Services / Investment Management",
+    "recent_news": [
+      "TD Asset Management announced the termination of select mutual funds effective October 25, 2024, to simplify its product lineup (June 2024).",
+      "TDAM published content highlighting its leadership in quantitative investing and AI-driven strategies (April 2024).",
+      "Asset management businesses at TD manage $454 billion in assets as of March 31, 2024."
+    ],
+    "culture_signals": [
+      "TDAM has a Business Innovation team focused on technology-driven solutions, suggesting a culture that values tech and data innovation within a large financial institution.",
+      "The firm emphasizes quantitative and AI-driven investing, indicating a data-forward, analytically oriented environment.",
+      "As a subsidiary of a major bank (TD Bank Group), the culture likely reflects structured corporate processes alongside innovation initiatives.",
+      "Full Stack Developer role is embedded in the asset management business unit rather than a standalone tech team, suggesting close collaboration between tech and finance professionals."
+    ],
+    "sources": [
+      "https://td.mediaroom.com/2024-06-05-TD-Asset-Management-Inc-announces-changes-to-its-mutual-fund-line-up",
+      "https://ca.linkedin.com/company/tdassetmanagement",
+      "https://www.newsfilecorp.com/release/205416/TD-Asset-Management-The-Future-of-Quantitative-Investing",
+      "https://bandana.com/jobs/5133e28e-8ed6-4a1a-9d0a-4d0232239c35",
+      "https://tdbank.jobs/toronto-on/full-stack-developer-td-asset-management/DC9281AE22B0443B9B97E17580DF5330/job"
+    ],
+    "research_failed": false
+  },
+  "source_file": "postings/full-stack-developer-td-bank-td-asset-management.pdf",
+  "extracted_at": "2026-08-10T16:42:56"
+}

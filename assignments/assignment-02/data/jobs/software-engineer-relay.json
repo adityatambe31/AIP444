@@ -1,0 +1,80 @@
+{
+  "job_title": "Software Engineer",
+  "company_name": "Relay",
+  "location": "Toronto, ON",
+  "remote_status": "not listed",
+  "posting_age_days": null,
+  "posting_age_note": "No date information provided in the job posting.",
+  "required_skills": [
+    "React",
+    "TypeScript",
+    "React Native",
+    "Node.js",
+    "Terraform",
+    "AWS",
+    "DynamoDB",
+    "RDS Postgres",
+    "Lambda",
+    "S3",
+    "SQS",
+    "SNS",
+    "SES",
+    "ElasticSearch",
+    "ECS",
+    "Cursor",
+    "Claude",
+    "GitHub",
+    "GitHub Actions",
+    "Datadog",
+    "Jira",
+    "Metabase"
+  ],
+  "preferred_skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "AWS",
+    "ECS",
+    "S3",
+    "RDS",
+    "DynamoDB",
+    "Lambda"
+  ],
+  "experience_level": {
+    "seniority": null,
+    "min_years": 2.0,
+    "max_years": null
+  },
+  "education_requirements": null,
+  "salary": {
+    "min_amount": 120600.0,
+    "max_amount": 147400.0,
+    "currency": "CAD",
+    "period": "yearly",
+    "raw_text": "$120,600 CAD to $147,400 CAD"
+  },
+  "key_responsibilities": [
+    "Own features across the full development lifecycle, from design and development to testing, deployment, and monitoring",
+    "Manage production systems, optimize infrastructure, and contribute to the availability, scalability, and resilience of the platform",
+    "Partner with Product, Design, and cross-functional teams to build solutions",
+    "Proactively identify areas for technical, process, and product improvement"
+  ],
+  "company_research": {
+    "summary": "The search results did not return clear, specific information about a single company called 'Relay' that is hiring software engineers. The results mostly cover the industrial relay market (electrical components) and a company called 'Global Relay' (a compliance/messaging platform). Without being able to identify the specific 'Relay' company the applicant is considering, a reliable profile cannot be constructed.",
+    "company_size": null,
+    "industry": null,
+    "recent_news": [],
+    "culture_signals": [],
+    "sources": [
+      "https://www.marketresearchfuture.com/reports/relay-market-12331",
+      "https://www.skyquestt.com/report/relay-market",
+      "https://www.fortunebusinessinsights.com/industry-reports/protective-relay-market-101461",
+      "https://www.marketsandmarkets.com/Market-Reports/solid-state-relay-market-260413598.html",
+      "https://tracxn.com/d/companies/global-relay/__yHbITLoBYbLIgToesyrQq377LyUjKxMsfbl1utDDFj4"
+    ],
+    "research_failed": true
+  },
+  "source_file": "postings/software-engineer-relay.pdf",
+  "extracted_at": "2026-08-10T17:00:59"
+}
