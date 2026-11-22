@@ -1,46 +1,28 @@
-# AIP444 - AI Programming
+# AIP444 — AI Programming for Developers
 
-**Student:** Aditya Tambe  
-**Student ID:** 171969223  
-**Course:** AIP444  
+**Exploring LLM Applications, RAG, Tool Calling, AI Agents & Evaluation**
 
----
+This repository documents my hands-on learning journey through AIP444 — AI Programming for Developers at Seneca Polytechnic.
 
-## About This Repo
+Throughout the course, I explored how Large Language Models can be integrated into software applications, moving beyond basic prompting to areas such as structured outputs, external tool integration, retrieval-augmented generation (RAG), model evaluation, and agentic workflows.
 
-This is my private monorepo for all labs and assignments in AIP444. It contains my work throughout the term using LLMs and AI APIs.
+The focus wasn't simply on getting an AI model to generate a response. It was understanding how to build applications around LLMs, validate their outputs, connect them to external systems, and improve their reliability.
 
-## Repo Structure
+The repository includes coursework, labs, assignments, and experiments that demonstrate these concepts and my development process.
 
-```text
-assignments/
-  assignment-01/
-  assignment-02/
-labs/
-  lab-01/
-  lab-02/
-  ...
-.env              # NOT committed to git (see .gitignore)
-.gitignore
-README.md
-```
+## What I explored
 
-## Tech Stack
+- **LLM API Integration:** Working with provider SDKs, authentication, request parameters, and API responses.
+- **Prompt Engineering:** Designing, testing, and refining prompts for different tasks.
+- **Structured Outputs:** Generating JSON responses and exploring schema validation.
+- **Function Calling:** Understanding how models interact with external tools and APIs.
+- **LLM Evaluations:** Exploring ways to test output quality, consistency, and reliability.
+- **Retrieval-Augmented Generation:** Learning about embeddings, retrieval pipelines, and contextual responses.
+- **Agentic AI:** Exploring multi-step workflows, tool use, and agent development.
+- **AI-Assisted Software Engineering:** Using coding assistants while reviewing, debugging, and validating generated code.
 
-- **Languages:** Python
-- **AI Provider:** OpenRouter.ai
-- **Libraries:** `openai` SDK, `python-dotenv` (Python) 
+## What this repository demonstrates
 
-## Setup
+My goal was to understand not only how LLM-powered features work, but also the engineering considerations involved in building reliable AI applications.
 
-1. Clone the repo
-2. Copy `.env.example` to `.env` and add your OpenRouter API key:
-   ```
-   OPENROUTER_API_KEY=sk-...
-   ```
-3. Navigate to a specific lab folder and install dependencies:
-
-   **Python:**
-   ```sh
-   pip install openai python-dotenv
-   ```
+These include API integration, data validation, error handling, testing, security, and the trade-offs involved in selecting different AI development approaches.
